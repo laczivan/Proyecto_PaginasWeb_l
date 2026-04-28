@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agregar LIbro</title>
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+    
+
+
+
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container-fluid">
+      <img src="logo.jpg" alt="Logo" width="120" height="120" class="d-inline-block align-text-top">
+
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+              data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+              aria-label="Toggle navigation">
+              <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+              <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-success" href="index.html">Principal</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-success" href="concursos.html">Concursos</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-success" href="colecciones.html">Colecciones</a>
+          </li>
+          <li>
+          <a class="nav-link text-success" href="mibiblioteca.html">Mi Biblioteca</a>
+        </li>
+
+          <li class="nav-item">
+          <li class="nav-item">
+            <div class="dropdown">
+              <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                aria-expanded="false">
+                Libros
+              </button>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">Accion</a></li>
+                <li><a class="dropdown-item" href="#">Aventura</a></li>
+                <li><a class="dropdown-item" href="#">Fantasia</a></li>
+                <li><a class="dropdown-item" href="#">Romance</a></li>
+              </ul>
+          </li>
+        </ul>
+        <form class="d-flex" role="search">
+          <input class="form-control me-2" type="search" placeholder="Search" aria-label="Buscar" />
+          <button class="btn btn-outline-success" type="submit">Buscar</button>
+        </form>
+        <li>
+
+
+<button type="button" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#modalIngresar">
+  Ingresar
+</button>
+
+<!-- Modal -->
+<div class="modal fade" id="modalIngresar" tabindex="-1" aria-labelledby="modalIngresarLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <div class="container text-center"><h4>Ingresar a Wonderland</h4></div>
+        
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <p class="text-center">Bienvenido, estamos encantado de verlo de nuevo :)</p>
+        
+      </div>
+      <div class="modal-footer">
+       <div class="d-grid gap-2 col-6 mx-auto">
+  <button class="btn btn-danger" type="button">Google</button>
+  <button class="btn btn-primary" type="button">Facebook</button>
+  <button class="btn btn-light" type="button">Telefono o Correo Electronico</button>
+</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+    
+  <button type="button" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#modalRegistrarse">
+  Registrarse
+</button>
+
+<!-- Modal -->
+<div class="modal fade" id="modalRegistrarse" tabindex="-1" aria-labelledby="modalRegistrarseLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <div class="container text-center"><h4>Bienvenido a Wonderland</h4></div>
+        
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        
+        <p class="text-center">Bienvenido, ¿Como desea registrarse? :)</p>
+        
+      </div>
+      <div class="modal-footer">
+       <div class="d-grid gap-2 col-6 mx-auto">
+  <button class="btn btn-danger" type="button">Google</button>
+  <button class="btn btn-primary" type="button">Facebook</button>
+  <button class="btn btn-light" type="button">Telefono o Correo Electronico</button>
+</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+      </div>
+    </div>
+  </nav>
+  
+
+  <div><
+    
+
+<div class="d-grid gap-2">
+  
+   
+
+
+  <button class="btn btn-success" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasRight" aria-controls="offcanvasRight">Por favor llene los campos requeridos para buscar su libro :)</button>
+
+<div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasRight" aria-labelledby="offcanvasRightLabel">
+
+  </div>
+
+
+
+
+
+  <div class="container text-center">
+  <div class="row">
+    <div class="col">
+      
+        
+<div class="card" style="width: 18rem;">
+  
+  <div class="card-body">
+    <h5 class="card-title">Book Cover</h5>
+    <img src="camara.jpg" class="card-img-top" alt="...">
+    
+    <p class="card-text">Accept formats: JPG, PNG. Max size: 2mb</p>
+     <div>
+<button type="button" class="btn btn-success">Buscar Libro</button>
+
+
+    </div>
+    
+  </div>
+  
+</div>
+
+
+    </div>
+    <div class="col">
+      
+        <h5 class="card-title">Add new Book to Collection</h5>
+        <br>
+        <form class="row g-3">
+  <div class="col-md-6">
+    <label for="inputEmail4" class="form-label">Titulo del Libro</label>
+    <input type="text" class="form-control" id="inputAddress" >
+  </div>
+  <div class="col-md-6">
+    <label for="inputPassword4" class="form-label">Autor</label>
+    <input type="text" class="form-control" id="inputAddress" >
+  </div>
+  <div class="col-12">
+    <label for="inputAddress" class="form-label">ISBN</label>
+    <input type="text" class="form-control" id="inputAddress" >
+  </div>
+  <div class="col-12">
+    <label for="inputState" class="form-label">Lenguaje</label>
+    <select id="inputState" class="form-select">
+      <option selected>Español</option>
+      <option>Ingles</option>
+       <option>Aleman</option>
+        <option>Frances</option>
+         <option>Chino</option>
+        
+    </select>
+  </div>
+  <div class="col-md-6">
+    <label for="inputCity" class="form-label">Lenguaje</label>
+    <input type="text" class="form-control" id="inputCity">
+  </div>
+  <div class="col-md-4">
+    <label for="inputState" class="form-label">Estado</label>
+    <select id="inputState" class="form-select">
+      <option selected>Guanajuato</option>
+      <option>Monterrey</option>
+       <option>Durango</option>
+        <option>Estado de Mexico</option>
+         <option>Toluca</option>
+          <option>CDMX</option>
+           <option>Chihuahua</option>
+    </select>
+  </div>
+  <div class="col-12">
+    <label for="inputAddress2" class="form-label">Formato</label>
+    <div class="btn-group" role="group" aria-label="Basic example">
+  <span class="badge rounded-pill text-bg-success">Hardcover</span>
+  <span class="badge rounded-pill text-bg-success">PaperBack</span>
+  <span class="badge rounded-pill text-bg-success">Ebook</span>
+  <span class="badge rounded-pill text-bg-success">AudioLibro</span>
+
+
+</form>
+   
+  </div>
+  </div>
+<br>
+<div class="d-grid gap-2">
+  
+  <a class="nav-link text-success" href="producto.html">Agregar Producto</a>
+
+<div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasRight" aria-labelledby="offcanvasRightLabel">
+  <div class="offcanvas-header">
+    <h5 class="offcanvas-title text-success" id="offcanvasRightLabel">Agrega un Nuevo Producto :)</h5>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+  </div>
+  <div class="offcanvas-body">
+
+
+
+<div class="card border-success mb-3" style="max-width: 18rem;">
+ 
+  <div class="card-body text-success">
+    <a class="nav-link text-success" href="agregarlibro.html">Añadir libro</a>
+  </div>
+</div>
+
+<div class="card border-success mb-3" style="max-width: 18rem;">
+  
+  <div class="card-body text-success">
+    <a class="nav-link text-success" href="producto.html">Producto</a>
+  </div>
+</div>
+
+<div class="card border-success mb-3" style="max-width: 18rem;">
+  
+  <div class="card-body text-success">
+    <h5 class="card-title">Me ha Gustado</h5>
+    <p class="card-text">La estanteria aun esta vacia</p>
+  </div>
+</div>
+
+
+<div class="card border-success mb-3" style="max-width: 18rem;">
+  
+  <div class="card-body text-success">
+    <h5 class="card-title">Archivo</h5>
+    <p class="card-text">La estanteria aun esta vacia</p>
+  </div>
+</div>
+
+
+<div class="card border-success mb-3" style="max-width: 18rem;">
+ 
+  <div class="card-body text-success">
+    <h5 class="card-title">Libros Comprados</h5>
+    <p class="card-text">Aun no ha comprado niugun libro</p>
+  </div>
+</div>
+
+    
+  </div>
+</div>
+
+
+ 
+  
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+</body>
+</html>
